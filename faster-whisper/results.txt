@@ -1,0 +1,8 @@
+1.2.1
+0.00-3.20 今天我們聊聊GIG Hub上的開源項目
+3.20-7.70 用Docker不屬Redis 再用Person 寫一個接口
+7.70-11.00 最後把使用說明寫進Rimmy
+
+0.00-11.06 今天我們聊聊 GitHub上的開源項目。用Docker不屬Redis,再用Python,寫一個接口。最後,把使用說明寫進README。
+
+0.00-11.06 今天我們聊聊 GitHub上的開源項目。用Docker不屬READES,再用Python、寫一個接口。最後,把使用說明寫進README。
