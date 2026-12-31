@@ -1,0 +1,7 @@
+1 CER=9.09%
+delete 8 '前' ''
+2 CER=9.09%
+insert 11 '' '。'
+3 CER=9.09%
+substitute 6 '三' '四'
+4 CER=0.00%
