@@ -4,4 +4,5 @@
 
 | 文章标题 | 博客链接 | 配套代码 | 下载 |
 | --- | --- | --- | --- |
+| 用 Orca 让两个 AI 并行改代码，和开两个终端有什么区别 | [知乎](https://zhuanlan.zhihu.com/p/2121898815137632572) · [CSDN](https://blog.csdn.net/weixin_42608414/article/details/173331494) | [源码与说明](./orca-worktree/) | [仓库 ZIP（打开 orca-worktree）](https://github.com/tongzm/blog-code/archive/c70d9c8caab249e37b63ccef57121ed35bdb097f.zip) |
 | AI 自动字幕总写错专业名词？试试提前给它一份词表 | [知乎](https://zhuanlan.zhihu.com/p/2120457587334308756) · [CSDN](https://blog.csdn.net/weixin_42608414/article/details/173142369) | [源码与说明](./faster-whisper/) | [ZIP](https://github.com/tongzm/blog-code/archive/070681548e9096f7121e5ff1769649c0fed823eb.zip) |
